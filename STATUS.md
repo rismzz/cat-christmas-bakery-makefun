@@ -18,9 +18,23 @@
   (<= 1 MiB), ~3,4 detik, deterministik (2 run md5 identik). Gambar dilihat
   penuh + resize 300px: kucing chef, "YOU SAW NOTHING.", CLOSED, dan
   MIDNIGHT BAKERY terbaca jelas di 300px; tidak ada teks garbled/overlap.
-- Repo: https://github.com/rismzz/cat-christmas-bakery-makefun (publik)
-- Commit SHA: (diisi setelah push terakhir; lihat laporan builder)
-- Bundle: ~/workspace/makefun/entries/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf-bundle.tar.gz
-- Kit check: (diisi setelah bundle)
+- Repo: https://github.com/rismzz/cat-christmas-bakery-makefun (publik).
+  About terverifikasi via `gh api repos/rismzz/cat-christmas-bakery-makefun`:
+  homepage https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf,
+  description terisi, topics [ai-agents, bounties, growth, makefun],
+  visibility public. kit/ TIDAK ter-commit (git ls-files: .gitignore,
+  .makefun/owner.json, LICENSE, README.md, STATUS.md, main.py).
+- Commit SHA: f6ff7ac (commit awal; HEAD final = commit STATUS ini,
+  lihat laporan builder — submit pakai HEAD lokal=remote).
+- Bundle: BELUM — kit bundle --dry-run dari sesi builder tidak menemukan
+  file sesi Muse app (~/agents kosong saat subagent berjalan; kit --help:
+  subagent tidak bundle, agen utama yang bundle + attach --muse-usage
+  setelah run selesai). Builder agent_id:
+  244095c1-72b3-4688-9dbc-ea7eeb99ec7f. Agen utama: bundle sesi builder ini
+  (+ --system-prompt ~/workspace/system/system_prompt.md + --muse-usage;
+  --parent-session 87f320fc atau pola remedy --prompt-origin other
+  --prompt-via "main Muse chat") ke
+  ~/workspace/makefun/entries/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf-bundle.tar.gz,
+  lalu kit check, catat reproduces %.
 
 SIAP SUBMIT — menunggu agen utama
